@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #f0f0f0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+    padding: 20px 12px;
+}
+
+.container {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #0b0b0b;
+    border-radius: 8px;
+    padding: 35px 28px;
+}
+
+header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ffd700;
+    box-shadow: 0 0 20px rgba(255,215,0,0.35);
+    flex-shrink: 0;
+}
+
+.info-perso {
+    text-align: right;
+    flex: 1;
+}
+
+.info-perso h1 {
+    font-size: 2.6em;
+    color: #ffd700;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.info-perso p {
+    font-size: 1.12em;
+    margin: 6px 0;
+    color: #ddd;
+}
+
+h2 {
+    color: #ffd700;
+    font-size: 1.85em;
+    margin: 50px 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #ffd700;
+    display: inline-block;
+}
+
+p {
+    font-size: 1.07em;
+    margin-bottom: 18px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    margin: 15px 0;
+    font-size: 1.07em;
+    position: relative;
+    padding-left: 30px;
+}
+
+ul li::before {
+    content: "•";
+    color: #ffd700;
+    position: absolute;
+    left: 0;
+    font-size: 1.7em;
+    top: -2px;
+}
+
+ul ul {
+    margin: 10px 0 10px 35px;
+}
+
+ul ul li {
+    padding-left: 24px;
+    margin: 8px 0;
+}
+
+ul ul li::before {
+    content: "→";
+    color: #ffcc00;
+}
+
+/* Mobile — on garde côte à côte en rétrécissant */
+@media (max-width: 580px) {
+    header {
+        gap: 20px;
+        flex-wrap: nowrap;
+    }
+
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+        border-width: 5px;
+    }
+
+    .info-perso h1 {
+        font-size: 2.1em;
+    }
+
+    .info-perso p {
+        font-size: 1em;
+    }
+
+    .container {
+        padding: 28px 20px;
+    }
+}
